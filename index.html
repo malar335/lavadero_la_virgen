@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavadero La Virgen</title>
+    <link rel="shortcut icon" href="images/logo/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="estilos.css">
+    <a aria-label="Chat on WhatsApp" href="https://wa.me/3218558088" target="_blank" id="boton_whatsapp">
+        <img alt="Chat on WhatsApp" src="icons/whatsapp estatico/icons8-whatsapp-48.png" />
+    </a>
+    <a href="index.html#inicio"><button id="ir_a_inicio">↑ Arriba</button></a>
+</head>
+<body>
+    <header class="principal">
+
+        <nav class="contenedor_navegacion" id="inicio"> <!--enlace de inicio -->
+            <div class="logo_lavadero">                
+                <img src="images/logo/modificado photoshop/logo1.2.png"><!-- pendiente poner logo-->
+            </div>
+
+            <ul class="menu_principal">
+
+                <li class="items_menu">
+                    <a href="index.html#inicio" class="links_navegacion">Inicio</a>
+                </li>
+                <li class="items_menu">
+                    <a href="index.html#servicios" class="links_navegacion">Servicios</a>
+                </li>       
+                <li class="items_menu">
+                    <a href="index.html#productos" class="links_navegacion">Nuestros Productos</a>
+                </li>
+                <li class="items_menu">
+                    <a href="quienes_somos.html" class="links_navegacion">Quiénes Somos</a>
+                </li>
+                <li class="items_menu">
+                    <a href="reservas.html" class="links_navegacion">Reservas</a>
+                </li>
+            </ul>         
+        </nav>
+        
+        <section class="inicio_lavadero">
+            <h1 class="titulo_lavadero">Lavadero La Virgen</h1>
+            <p class="slogan_lavadero">El arte de la limpieza de tu vehículo en cada detalle.</p>
+            <a href="quienes_somos.html" class="quienes_somos">Quiénes Somos</a>
+            
+
+            <!--<video src="images/video de portada/Video sede2 2025-03-11 at 6.05.44 AM.mp4" autoplay="" loop="" muted="" class="banner__video"></video>-->
+        </section>
+
+        <main>
+
+            <section class="servicios" id="servicios">
+                <h2 class="subtitle"> Tipos De Lavada y Precios </h2>
+                
+                <p class="about__servicios"> Tu carro impecable, con el mejor servicio y al mejor precio. </p>               
+                <div class="precios_lavadero">
+                    <div style="display: flex; flex-direction: row;">
+                    <article class="camioneta_1">
+                        <img src="images/servicios/tamaño modificado/sin volco.png" class="camioneta_1">
+                        <h3 class="titulo_camioneta1">Camioneta Con Volco</h3>
+                        
+                        
+                        <div> <!--camioneta con volco-->
+                            <div>
+                                <strong class="tipo_lavado">Tipo 1 </strong>
+                                <button  onclick="cvolco_tipo1()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="cvolco_tipo1" style="display: none;">
+                            
+                                    <strong>Precio 35.000</strong>
+                                    <br></br>    
+                                    <div style="text-align: justify;">                                   
+                                        Agua, jabón, secado, aspirado,
+                                        limpieza de vidrios, betún 
+                                        o gliserina en llantas.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>                                
+                                <strong class="tipo_lavado">Tipo 2 </strong>
+                                <button  onclick="cvolco_tipo2()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="cvolco_tipo2" style="display: none;">
+                            
+                                    <strong>Precio 70.000</strong> 
+                                    <br><br>                            
+                                    <div style="text-align: justify;">   
+                                        Agua, jabón, aspirado,
+                                        desmanchada, limpieza de vidrios,
+                                        betun o gliserina en llantas.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <strong class="tipo_lavado">Tipo 3 </strong>
+                                <button  onclick="cvolco_tipo3()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="cvolco_tipo3" style="display: none;">  
+
+                                    <strong>Precio 150.000</strong>
+                                    <br><br>
+                                    <div style="text-align: justify;"> 
+                                        Agua, jabón, aspirado,
+                                        desmanchada, limpieza de vidrios,
+                                        betún o gliserina en llantas,
+                                        motor, restauración de partes negras
+                                        lavada de chasís y grafito.
+                                        </div> 
+                                </div>
+                            </div>
+                        </div>
+                    </article>   
+                    
+                    <article class="camioneta_2">
+                        <img src="images/servicios/tamaño modificado/con volco.jpg" class="camioneta_2">
+                        <h3 class="titulo_camioneta">Camioneta Sin Volco</h3>
+                        <div> <!--camioneta sin volco-->        
+                            <div>       
+                                <strong class="tipo_lavado">Tipo 1</strong>
+                                <button  onclick="svolco_tipo1()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="svolco_tipo1" style="display: none;"> 
+                                
+                                    <strong>Precio 30.000</strong>
+                                    <br></br>                                    
+                                    <div style="text-align: justify;">
+                                        Agua, jabón, secado, aspirado,
+                                        limpieza de vidrios, betún 
+                                        o gliserina en llantas.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>    
+                                <strong class="tipo_lavado">Tipo 2</strong>
+                                <button  onclick="svolco_tipo2()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+
+                                <div id="svolco_tipo2" style="display: none;"> 
+                                
+                                    <strong>Precio 60.000</strong>
+                                    <br></br> 
+                                    <div style="text-align: justify;">
+                                        Agua, jabón, aspirado,
+                                        desmanchada, limpieza de vidrios,
+                                        betún o gliserina en llantas.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <strong class="tipo_lavado">Tipo 3</strong>
+                                <button  onclick="svolco_tipo3()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="svolco_tipo3" style="display: none;"> 
+                                
+                                    <strong>Precio 140.000</strong>
+                                    <br></br>
+                                    <div style="text-align: justify;">
+                                        Agua, jabón, aspirado,
+                                        desmanchada, limpieza de vidrios,
+                                        betún o gliserina en llantas,
+                                        motor, restauración de partes negras
+                                        lavada de chasís y grafito.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>  
+                    
+
+                    <article class="automovil">
+                        <img src="images/servicios/tamaño modificado/Automovil.jpg" class="automovil">
+                        <h3 class="automovil">Automóvil</h3>
+                        <div> <!--Automovil-->                              
+                            <div>                                       
+                                <strong class="tipo_lavado">Tipo 1</strong>
+                                <button  onclick="automovil_tipo1()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="automovil_tipo1" style="display: none;"> 
+                            
+                                    <strong>Precio 25.000</strong>
+                                    <br><br>
+                                    <div style="text-align: justify;">
+                                        Agua, jabón, secado, aspirado,
+                                        limpieza de vidrios, betún 
+                                        o gliserina en llantas.
+                                    </div>
+                                </div>
+                            </div>  
+
+                            <div>
+                                <strong class="tipo_lavado">Tipo 2</strong>
+                                <button  onclick="automovil_tipo2()" type="button" class="btn btn-success">Ver más...</button>
+                                <br><br>
+                                <div id="automovil_tipo2" style="display: none;"> 
+                            
+                                    <strong>Precio 50.000</strong>
+                                    <br></br>
+                                    <div style="text-align: justify;">
+                                        Agua, jabón, aspirado,
+                                        desmanchada, limpieza de vidrios,
+                                        betún o gliserina en llantas.
+                                    </div>
+                                </div>
+                            </div>
+
+                                                            
+                            <div>                                    
+                                <strong class="tipo_lavado">Tipo 3</strong>
+                                <button  onclick="automovil_tipo3()" type="button" class="btn btn-success">Ver más...</button>
+                                <br></br>                                    
+                                <div id="automovil_tipo3" style="display: none;"> 
+                        
+                                <strong>Precio 110.000</strong>
+                                <br><br>
+                        
+                                <div style="text-align: justify;">
+                                        Agua, jabón, aspirado,
+                                        desmanchada, limpieza de vidrios,
+                                        betún o gliserina en llantas,
+                                        motor, restauración de partes negras
+                                        lavada de chasís y grafito.
+                                    </div>
+                                </div>
+                            </div>        
+                        </div>
+                    </article> 
+                    </div>
+
+                    <div style="display: flex; flex-direction: row;">
+                    <article class="motos">
+                        <img src="images/servicios/tamaño modificado/motos.png" class="motos">
+                        <h3 class="motos">Motos</h3>
+                        <div> <!--Motos-->
+                            
+                                <div>                                         
+                                    <strong class="tipo_lavado">Tipo 1</strong> 
+                                    <button  onclick="moto_tipo1()" type="button" class="btn btn-success">Ver más...</button>
+                                    <br><br>
+                                    <div id="moto_tipo1" style="display: none;">                                     
+                                
+                                        <strong>Precio 16.000</strong>
+                                        <br></br>
+                                        <div style="text-align: justify;">
+                                            Agua, jabón,betún 
+                                            o gliserina en llantas.
+                                        </div>
+                                    </div>        
+                                </div> 
+
+                                <div>
+                                    <strong class="tipo_lavado">Tipo 2</strong>
+                                    <button  onclick="moto_tipo2()" type="button" class="btn btn-success">Ver más...</button>
+                                    <br><br>
+                                    <div id="moto_tipo2" style="display: none;">  
+
+                                        <strong>Precio 20.000</strong>
+                                        <br></br>
+                                        <div style="text-align: justify;">
+                                            Agua, jabón, brillada de tanque,
+                                            betún o gliserina en llantas.
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+
+                                <div>
+                                    <strong class="tipo_lavado">Tipo 3</strong>
+                                    <button  onclick="moto_tipo3()" type="button" class="btn btn-success">Ver más...</button>
+                                    <br><br>
+                                    <div id="moto_tipo3" style="display: none;">        
+                                                                        
+                                        <strong>Precio 24.000</strong>
+                                        <br></br>
+                                        <div style="text-align: justify;">
+                                            Agua, jabón, brillada de tanque,
+                                            betún o XS en llantas, restauración de 
+                                            partes negras.
+                                        </div>
+                                    </div>
+                                </div>  
+                        </div>
+                    </article>     
+                    
+
+                    <article class="cascos">
+                        <img src="images/servicios/tamaño modificado/casco.jpg" class="cascos">
+                        <h3 class="cascos">Cascos</h3>
+                        <div>  <!--Cascos-->     
+                            <strong class="tipo_lavado">Lavada Estandar</strong>
+                            <button  onclick="casco_estandar()" type="button" class="btn btn-success">Ver más...</button>
+                            <br></br>                                    
+                            <div id="casco_estandar" style="display: none;">                                  
+                            
+                                <strong>Precio 14.000</strong>
+                                <br></br>
+                                <div style="text-align: justify;">
+                                    Limpieza profunda interna y externa,
+                                    desinfección al vapor, lavado de acolchados,
+                                    limpieza de visera y secado. 
+                                </div>    
+                            </div>                              
+                        </div>
+                    </article>
+                    </div>
+
+                </div>
+                    <a href="reservas.html" class="price__cta">Solicitar Cita</a>
+            </section>
+            
+            
+            
+            <section class="productos" id="productos">
+                    <h2 class="subtitle">Nuestros Productos</h2>
+                    <p class="about__servicios">Eco-limpieza, refrescos y fragancia: todo lo que tú y tu auto necesitan.</p>
+
+                <div class="demo">
+                        
+                        <div class="productos_lavadero">
+                            <article  class="Para_tu_vehiculo" >        
+                                    <img src="images/servicios/tamaño modificado/para tu vehiculo/ambientador.jpg">
+                                    <h3 class="ambientador">Para Tu Vehículo</h3>
+                                    <div>                                     
+                                        <div style="text-align: justify; color: black;">                                             
+                                            Equipa tu vehículo con lo mejor. Encuentra productos de calidad para el cuidado, mantenimiento y estilo. Ademas, encuentra nuestros ambientadores para tener aromas duraderos, elegantes y perfectos para cada estilo.
+                                            <!--Refresca tu viaje con nuestros ambientadores para vehículos.
+                                            Aromas duraderos, elegantes y perfectos para cada estilo.-->
+                                        </div>
+
+                                        <!--<button onclick="window.location.href='productos.html';" type="button" class="btn btn-success para_tu_vehiculo">
+                                            Ver mas...
+                                        </button>
+                                        <a href="productos.html" class="para_tu_vehiculo"> Ver productos</a>-->
+                                    </div>
+                                
+                            </article>
+                        </div>
+                    
+
+                        <div class="productos_biodegradables" >
+                            <article class="amigables_medio_ambiente">
+                                <img src="images/servicios/tamaño modificado/para tu vehiculo/ecoamigable.jpg">
+                                    <h3 class="amigables">Productos Biodegradables</h3>
+                                    <div> 
+                                        
+                                        <div style="text-align: justify; color: black;">   
+                                            <!--<img src="imagen productos amigables con el medio ambiente" class="amigables">-->           
+                                            
+                                            Ofrecemos lavado de carros con productos ecológicos que cuidan tu vehículo y el planeta. ¡Limpieza profunda, brillo duradero y cero impacto ambiental!
+                                        </div>   
+                                        <!--<a href="productos.html" class="amigables_medio_ambiente"> Ver productos</a>-->
+                                        
+                                    </div>                            
+                            </article>
+                        </div>
+                        
+                    <div class="refrescos">
+                        <article class="refrescos_lavadero">
+                            <img src="images/servicios/tamaño modificado/para tu vehiculo/bebidas.jpg">
+                            <h3 class="refrescos">Drink & Wash</h3>
+                            
+                                <div style="text-align: justify; color: black;">   
+                                    <!--<img src="imagen de refrescos" class="refrescos"> -->                          
+                                    
+                                    Lavado y bebidas en un solo lugar: dale a tu vehículo el cuidado que se merece mientras disfrutas de una bebida refrescante
+                                </div> 
+                                <!--<a href="bebidas" class="bebidas"> Ver productos</a>  -->
+                                                    
+                        </article>
+                    </div>
+                </div>
+
+                <div>
+                <a href="productos.html" class="price__cta">Ver Productos</a> 
+                </div> 
+            </section           
+        </main>
+
+
+        <footer>
+            
+            <div class="contenedor_footer">
+
+                <div class="Horario">
+                    <h3>Horario</h3>
+                    <p>Lunes - Viernes: 8 a.m - 6 p.m
+                    <br> <br>
+                    Sábados: 7 a.m - 6 p.m
+                    <br><br>
+                    Domingos - Festivos: 7 a.m - 4 p.m
+                    <br><br>
+                    </p>                      
+                </div>
+
+                <div class="redes_sociales" >
+                    <h3>Contacto</h3>
+                    <p>Contacto: 3218558088</p>
+
+                    <h3>Redes Sociales</h3>
+                    <img alt="Chat on WhatsApp" src="icons/whatsapp estatico/icons8-whatsapp-48.png" />
+                    <img alt="Chat on instagram" src="icons/whatsapp estatico/icons8-instagram.svg" />
+                    <img alt="Chat on facebook" src="icons/whatsapp estatico/icons8-facebook.svg" />
+                    <!-- <img alt="chat on tik_tok" src="icons/whatsapp estatico/tik_tok.svg "/> -->                            
+
+                </div>
+
+                
+                <div class="ubicacion"> 
+                                      
+                    <h3>Ubicación</h3>
+                    <div class="cont_text_ubi">
+
+                        <div>
+                            <a class="icono_mapa" href="https://maps.app.goo.gl/aQ5FzxbQxuBoAaHGA" target="_blank">
+                              <img src="icons/icons8-google-maps-nuevo.svg" alt="Ver ubicación en Google Maps" width="50px" height="50px" style="vertical-align: middle; margin-right: 8px;">
+                            </a>
+                            <span> Cra. 16 #7-105 parqueadero santa Ana (Gta, Ant.)</span>
+                            <br><br>
+                        </div>
+                            <!--<h4><a class="icono_mapa" href="https://maps.app.goo.gl/aQ5FzxbQxuBoAaHGA" target="_blank">
+                            <img src="icons/icons8-google-maps-nuevo.svg" alt="Ver ubicación en Google Maps" width="30px" height="30px">
+                            </a>
+                            </h4>
+                            <div>Cra. 16 #7-105 parqueadero santa Ana (Gta, Ant.)</div>-->
+
+                                                    
+                            <div class="espacio_mapas">
+                                <a class="icono_mapa" href="https://maps.app.goo.gl/5woM4s5eLKvqAPWG8" target="_blank">
+                                  <img src="icons/icons8-google-maps-nuevo.svg" alt="Ver ubicación en Google Maps" width="50px" height="50px" style="vertical-align: middle; margin-right: 8px;">
+                                </a>
+                                <span> Carrera 14# 10-90 La Virgen (Gta, Ant.)</span>
+                                
+                            </div>
+                            <!--<h4><a class="icono_mapa" href="https://maps.app.goo.gl/5woM4s5eLKvqAPWG8" target="_blank">
+                            <img src="icons/icons8-google-maps-nuevo.svg" alt="Ver ubicación en Google Maps" width="30px" height="30px">
+                            </a>
+                            </h4>                                         
+                            <div>Carrera 14# 10-90 La Virgen (Gta, Ant.)</div>-->
+                    </div>     
+                </div>                
+            </div>
+
+            <div class="derechos_reservados">                 
+                <h2 class="footer__copyrigth">Todos los derechos reservados &copy;2025 MALAR</h2>
+            </div>
+
+        </footer>
+    
+    </header>
+
+
+</body>
+
+</html>
+
+<script>
+//funciones para camioneta con volco
+    function cvolco_tipo1(){
+        
+    document.getElementById("cvolco_tipo1").style.display = "block";
+    document.getElementById("cvolco_tipo2").style.display = "none";
+    document.getElementById("cvolco_tipo3").style.display = "none";
+    }
+
+    function cvolco_tipo2(){
+        
+    document.getElementById("cvolco_tipo2").style.display = "block";
+    document.getElementById("cvolco_tipo1").style.display = "none";
+    document.getElementById("cvolco_tipo3").style.display = "none";
+    }
+
+    function cvolco_tipo3(){
+        
+    document.getElementById("cvolco_tipo3").style.display = "block";
+    document.getElementById("cvolco_tipo1").style.display = "none";
+    document.getElementById("cvolco_tipo2").style.display = "none";
+    }
+
+    //funciones para camioneta sin volco
+    function svolco_tipo1(){
+        
+    document.getElementById("svolco_tipo1").style.display = "block";
+    document.getElementById("svolco_tipo2").style.display = "none";
+    document.getElementById("svolco_tipo3").style.display = "none";
+    }
+
+    function svolco_tipo2(){
+        
+    document.getElementById("svolco_tipo2").style.display = "block";
+    document.getElementById("svolco_tipo1").style.display = "none";
+    document.getElementById("svolco_tipo3").style.display = "none";
+    }
+
+    function svolco_tipo3(){
+        
+    document.getElementById("svolco_tipo3").style.display = "block";
+    document.getElementById("svolco_tipo1").style.display = "none";
+    document.getElementById("svolco_tipo2").style.display = "none";
+    }
+
+    //funciones para automovil
+    function automovil_tipo1(){
+        
+        document.getElementById("automovil_tipo1").style.display = "block";
+        document.getElementById("automovil_tipo2").style.display = "none";
+        document.getElementById("automovil_tipo3").style.display = "none";
+    }
+    function automovil_tipo2(){
+        
+        document.getElementById("automovil_tipo2").style.display = "block";
+        document.getElementById("automovil_tipo1").style.display = "none";
+        document.getElementById("automovil_tipo3").style.display = "none";
+    }
+
+    function automovil_tipo3(){
+        
+        document.getElementById("automovil_tipo3").style.display = "block";
+        document.getElementById("automovil_tipo1").style.display = "none";
+        document.getElementById("automovil_tipo2").style.display = "none";
+    }
+
+    
+    //funciones para moto
+    function moto_tipo1(){
+        
+        document.getElementById("moto_tipo1").style.display = "block";
+        document.getElementById("moto_tipo2").style.display = "none";
+        document.getElementById("moto_tipo3").style.display = "none";
+    }
+
+    function moto_tipo2(){
+        
+        document.getElementById("moto_tipo2").style.display = "block";
+        document.getElementById("moto_tipo1").style.display = "none";
+        document.getElementById("moto_tipo3").style.display = "none";
+    }
+
+    function moto_tipo3(){
+        
+        document.getElementById("moto_tipo3").style.display = "block";
+        document.getElementById("moto_tipo1").style.display = "none";
+        document.getElementById("moto_tipo2").style.display = "none";
+    }
+
+    //función para casco
+    //funciones para camioneta con volco
+    function casco_estandar(){
+        
+        document.getElementById("casco_estandar").style.display = "block";
+        
+        }
+    
+
+
+
+</script>

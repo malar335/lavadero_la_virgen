@@ -1,0 +1,365 @@
+/* Reset básico para limpiar márgenes y padding predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+#ir_a_inicio {
+    position: fixed;  /* Fija el botón en la pantalla */
+    bottom: 20px;     /* Lo posiciona 20px desde la parte inferior */
+    right: 20px;      /* Lo posiciona 20px desde la parte derecha */
+    padding: 10px 15px;
+    background-color: #ffdd57; /* Azul */
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s;
+}
+
+#ir_a_inicio:hover {
+    background-color: #ffc107; /*cambio de color al pasar el mouse*/
+}
+
+#boton_whatsapp{
+    position: fixed;  /* Fija el botón en la pantalla */
+    bottom: 60px;     /* Lo posiciona 20px desde la parte inferior */
+    right: 20px;      /* Lo posiciona 20px desde la parte derecha */
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to right, #007bff, #00c6ff);/*dos colores de fondo de pantalla*/
+    color: white; /*titulo "tipos de lavada y precios"*/
+    padding: 0px 0px; /*espacio de margenes superior y lateral*/
+    text-align: center;
+}
+
+nav { /*menu de navegacion "inicio, servicios..."*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background:   #0056b3; /*#0057b39e;*/ 
+}
+
+.logo_lavadero img { /*logo del lavadero esquina superior izquierda*/
+    width: 120px;
+    height: auto;
+}
+
+.menu_principal { /*letras del menu principal*/
+    list-style: none;
+    display: flex;
+}
+
+.items_menu { /*distancia entre palabras del menu*/
+    margin: 0 15px;
+}
+
+.links_navegacion {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: color 0.5s ease;
+}
+
+.links_navegacion:hover {
+    color: #ffdd57;
+}
+
+.inicio_lavadero {/*"lavadero la virgen" slogan y boton quienes somos*/
+    text-align: center;
+    padding: 50px 20px;
+    background: url('lavadero-fondo.jpg') no-repeat center center/cover;
+    color: white;
+}
+
+.titulo_lavadero { /*tamaño y tipo de letra*/
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.slogan_lavadero {/*tamaño y tipo de letra de slogan*/
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.quienes_somos { /*boton "quienes somos" en pagina de inicio*/
+    display: inline-block;
+    background: #ffdd57;
+    color: #333;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.quienes_somos:hover { /*cambio de color de boton*/
+    background: #ffc107;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 36px; /* tamaño de letra "tipos de lavada y precios"*/
+    margin-bottom: 20px;
+}
+
+.about__servicios{ /*eslogan de tipos de lavado y servicios*/
+    text-align: center;
+    font-size: 24px; /* tamaño de letra "tipos de eslogan "servicios"*/
+    margin-bottom: 20px;
+}
+
+.precios_lavadero { /*sesión de precios*/
+    display: flex;
+    flex-wrap: wrap;
+    color: #333;
+    justify-content: center;
+    grid-template-columns: repeat(3, 1fr);
+    align-content: center;
+    
+}
+
+/*boton ver mas en lista de precios*/
+/*
+.btn-success{
+    background: #ffdd57;
+    border-radius: 10%;
+}
+
+.btn-success:hover{
+    background: #ffc107;
+}
+*/
+
+
+/*sección de nuestros productos*/
+.Para_tu_vehiculo{ 
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    height: 425px;
+}
+
+.amigables_medio_ambiente{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;   
+}
+
+.refrescos_lavadero{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    height: 425px;
+}
+
+
+
+
+.productos {
+    display: grid;
+    flex-wrap: wrap;
+    color: #333;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    height: auto;       
+}
+
+article { /*recuadros de precios y servicios*/
+    background: white;/*color de fondo de recuadros */
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px  rgba(0, 0, 0, 2); /*rgba(0, 0, 0, 0.2)*/ /*sombra de recuadros*/
+    max-width: 300px;
+    height: auto;
+    text-align: center;
+    /*border: solid 1px red;identiicar tamaños*/
+    }
+
+    .contenedor_productos_lavadero {
+        background: white;/*color de fondo de recuadros */
+        padding: 20px;
+        margin: 15px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px  rgba(0, 0, 0, 2); /*rgba(0, 0, 0, 0.2)*/ /*sombra de recuadros*/
+        max-width: 300px;
+        height: auto;
+        text-align: center;
+        /*border: solid 1px red;identiicar tamaños*/
+    }
+
+article img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+h3 {/*imagenes de sesion de servicios*/
+    margin: 10px 0;
+    font-size: 24px;
+    color: #0056b3;
+}
+
+.price__cta { /*boton "Solicitar Cita" en pagina de inicio*/
+    display: inline-block;
+    background: #ffdd57;
+    color: #333;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    margin-top: 20px;
+}
+.price__cta:hover { 
+    background: #ffc107;
+}
+
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;          
+}
+
+.contenedor_footer{
+    display: flex; 
+    width: 100%;
+
+}
+
+.Horario{
+   /* border: solid 1px red;*/
+    width: 33%;
+    margin: 20px;
+    
+}
+
+.redes_sociales{
+    /*border: solid 1px red;*/
+    width: 33%;
+    margin: 20px;
+}
+
+.ubicacion{
+    /*border: solid 1px red;*/
+    width: 33%;
+    margin: 20px;    
+}
+
+.cont_text_ubi{
+    line-height: 0%; 
+     
+}
+.espacio_mapas{
+    padding: 20px;
+}
+
+
+.icono_mapa{
+    text-decoration: none;
+}
+
+h4 {/*tamaño de letra de derechos reservados en footer*/
+    margin: 25px 0;/*espacio entre sede1 y sede2 en footer*/
+    font-size: 20px;
+    color: #0056b3;
+}
+
+.tipo_lavado{ /*color "subtutilo "tipo 1"*/
+    color:#007bff; 
+}
+
+.productos{ /*titulo y subtitulo de "nuestros productos"*/
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+                         /*css de pagina de productos*/
+
+.imagen_pagina_productos_en_construccion{
+    display: flex;
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+}
+
+                         /*css página de formulario de reservas*/
+
+/*sesion "quienes somos"*/
+
+.titulos_quienes_somos{   
+    font-size:22px
+}
+
+.quienes_somos_pagina{
+    text-align: center;
+    width: 60%;
+    margin: auto;    
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+    color:white;
+    font-size:20px;
+}
+
+.nuestros_valores_parrafo{
+    font-size:18px;
+}
+
+.demo{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+    
+}
+
+/*página formulario de reserva*/
+.formulario_reserva{
+        /*border: solid 1px red;*/
+        border: solid #0945866b;
+        background-color: #007bff;
+        padding: 20px;
+        border-radius: 8px;        
+        width: 450px;
+        text-align: left;
+        margin:auto;
+    }
+
+    .punto_servicio{
+        /*border: solid 1px red;*/
+        border: solid #0945866b;
+        background-color: #007bff;
+        padding: 20px;
+        border-radius: 8px;        
+        width: 450px;
+        text-align: left;
+        margin:auto;
+    }

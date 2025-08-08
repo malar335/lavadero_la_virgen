@@ -1,0 +1,37 @@
+tipo 1 para camionetas con volco, sin volco y automóviles
+<br></br>
+camionetas con volco 
+agua, jabon, secado, aspirado,
+limpieza de vidrios, betún 
+o gliserina en llantas
+
+tipo 2 para camionetas con volco, sin volco y automóviles
+<br></br>
+agua, jabon, aspirado,
+desmanchada, limpieza de vidrios,
+betun o gliserina en llantas
+
+tipo 3 para camionetas con volco, sin volco y automóviles
+<br></br>
+agua, jabon, aspirado,
+desmanchada, limpieza de vidrios,
+betun o gliserina en llantas,
+motor, restauración de partes negras
+lavada de chasis y grafito.
+
+
+tipo 1 para motos
+<br></br> 
+agua, jabon,betún 
+o gliserina en llantas
+
+tipo 2 para motos
+<br></br> 
+agua, jabon,brillada de tanque, betún 
+o gliserina en llantas
+
+
+tipo 3 para motos
+<br></br> 
+agua, jabon,brillada de tanque, betún 
+o xs en llantas, restauración de partes negras

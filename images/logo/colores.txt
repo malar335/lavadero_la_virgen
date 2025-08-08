@@ -1,0 +1,7 @@
+#00AFEB--> azul
+#181818 --> negro
+#B6B6B6 --> gris
+#ECCB9E --> dorado
+#FBCE71 --> otro dorado mas oscurito
+
+

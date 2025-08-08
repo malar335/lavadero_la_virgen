@@ -1,0 +1,97 @@
+/* Reset básico para limpiar márgenes y padding predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+#ir_a_inicio {
+    position: fixed;  /* Fija el botón en la pantalla */
+    bottom: 20px;     /* Lo posiciona 20px desde la parte inferior */
+    right: 20px;      /* Lo posiciona 20px desde la parte derecha */
+    padding: 10px 15px;
+    background-color: #ffdd57; /* Azul */
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s;
+}
+
+#ir_a_inicio:hover {
+    background-color: #ffc107; /*cambio de color al pasar el mouse*/
+}
+
+#boton_whatsapp{
+    position: fixed;  /* Fija el botón en la pantalla */
+    bottom: 60px;     /* Lo posiciona 20px desde la parte inferior */
+    right: 20px;      /* Lo posiciona 20px desde la parte derecha */
+}
+
+
+
+h2 {
+    margin: 0px 0; /*cambio de color entre menu principal y pagina inicio*/
+    font-size: 24px;
+    color: #0056b3;
+}
+
+/*main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background:   #0056b3; /*#0057b39e;*/ 
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items:center;
+        padding: 15px 20px;
+        background:   #0056b3; /*#0057b39e;*/ 
+    }
+
+    main{
+        background: linear-gradient(to right, #007bff, #00c6ff);
+        color: white;
+        padding: 0px 0;
+        text-align: center;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+              
+    }
+    .logo_lavadero img {
+        width: 120px;
+        height: auto;
+    }
+    
+    .menu_principal {
+        list-style: none;
+        display: flex;
+    }
+
+    .items_menu {
+        margin: 0 15px;
+    }
+
+    .links_navegacion {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        transition: color 0.5s ease;
+    }
+
+    
